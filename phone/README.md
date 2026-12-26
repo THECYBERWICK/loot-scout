@@ -2,7 +2,9 @@
 
 The phone version of [Loot Scout](../README.md), for iPhone and Android. It's a web app: you open a link, add it to your Home Screen, and it works like any other app, notifications included.
 
-**It's new.** There's no public link yet, so for now you [put it online yourself](#put-it-online). It has passed its tests in phone-sized browsers, but it hasn't been tried on a real phone yet.
+**It needs [Cloudflare](https://www.cloudflare.com) to run.** A small server checks the stores and sends the notifications, and it runs on Cloudflare's free plan. There's no public link yet, so for now you [put it online yourself](#put-it-online) with your own free account.
+
+**It's new.** It has passed its tests in phone-sized browsers, but it hasn't been tried on a real phone yet.
 
 ![Three phones showing the free games, how to claim one, and the games already claimed](phone.png)
 

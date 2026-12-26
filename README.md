@@ -7,9 +7,10 @@ It comes in two versions, both in this repository:
 | | Windows version | Phone version |
 |---|---|---|
 | **Works on** | Windows 10 and 11 | iPhone, iPad and Android |
-| **Get it** | [Download the latest version](../../releases/latest) | [Put it online yourself](phone/README.md#put-it-online). It's new, and there's no public link yet |
+| **Get it** | [Download the latest version](../../releases/latest) | [Put it online yourself](phone/README.md#put-it-online) with a free Cloudflare account. It's new, and there's no public link yet |
+| **Needs Cloudflare** | No | Yes, to run its server. The free plan is enough |
 | **What it is** | An app that waits by the clock | An app you add to your Home Screen from a link, with no app store |
-| **Who does the checking** | Your PC, using about 2 MB of memory | A small free server, so your battery doesn't have to |
+| **Who does the checking** | Your PC, using about 2 MB of memory | A small server on Cloudflare, so your battery doesn't have to |
 | **Games you already own** | Skipped, because it can see your Steam and Epic libraries | Listed, because phones can't see your libraries. Press **Skip** |
 | **Instructions** | [On this page](#the-windows-version) | [On the phone version's page](phone/README.md) |
 
@@ -37,6 +38,8 @@ Steam and Epic don't allow it. Their rules ban programs that press their buttons
 ## The phone version
 
 It works like the Windows version: the same stores, the same notifications and the same last call before a game runs out. Its code, how to get it on your phone and how to use it are in the [phone folder](phone/README.md).
+
+**It needs [Cloudflare](https://www.cloudflare.com) to run.** A small server checks the stores and sends the notifications, because a phone app like this one can't do that while it's closed. The server runs on Cloudflare's free plan. There's no public link yet, so for now you set it up with your own free account: [here's how](phone/README.md#put-it-online). The Windows version doesn't need any of this.
 
 It has passed its tests in phone-sized browsers, but it hasn't been tried on a real phone yet.
 
