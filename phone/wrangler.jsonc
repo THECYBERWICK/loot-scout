@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "loot-scout",
+  "main": "src/index.js",
+  "compatibility_date": "2026-07-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // The app itself. Cloudflare serves these files without running the server.
+  "assets": { "directory": "./public" },
+  "durable_objects": { "bindings": [{ "name": "SCOUT", "class_name": "Scout" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Scout"] }],
+  "observability": { "enabled": true }
+}

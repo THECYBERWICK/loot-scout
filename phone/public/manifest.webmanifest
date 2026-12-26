@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Loot Scout",
+  "short_name": "Loot Scout",
+  "description": "Watches Epic, Steam, Xbox and GOG, and tells you when a paid game is free.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1f272b",
+  "theme_color": "#1f272b",
+  "categories": ["games", "utilities"],
+  "screenshots": [
+    { "src": "/shots/free.jpg", "sizes": "1080x2340", "type": "image/jpeg", "form_factor": "narrow", "label": "The games that are free now" },
+    { "src": "/shots/claimed.jpg", "sizes": "1080x2340", "type": "image/jpeg", "form_factor": "narrow", "label": "The games you claimed" }
+  ],
+  "icons": [
+    { "src": "/icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

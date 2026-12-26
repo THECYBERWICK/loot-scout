@@ -1,0 +1,19 @@
+{
+  "name": "loot-scout-phone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --test test/server.test.mjs test/app.test.mjs",
+    "qr": "esbuild qr.src.js --bundle --minify --format=esm --banner:js=\"// uqr, MIT License, (c) Project Nayuki, (c) 2023 Anthony Fu. See /licenses.txt\" --outfile=public/qr.js"
+  },
+  "devDependencies": {
+    "http_ece": "^1.2.1",
+    "playwright-core": "^1.55.0",
+    "uqr": "^0.1.3",
+    "wrangler": "^4.177.0"
+  }
+}

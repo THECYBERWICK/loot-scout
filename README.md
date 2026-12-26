@@ -1,12 +1,25 @@
 # Loot Scout
 
-Loot Scout is a free Windows app that tells you when paid games go free. Twice a day it checks Epic Games, Steam, Xbox, GOG and more. When it finds something, you get a notification with a button that takes you straight to the claim page.
+Loot Scout is a free app that tells you when paid games go free. Twice a day it checks Epic Games, Steam, Xbox, GOG and more. When it finds something, you get a notification that takes you straight to the claim page.
 
-### [Download the latest version](../../releases/latest)
+It comes in two versions, both in this repository:
+
+| | Windows version | Phone version |
+|---|---|---|
+| **Works on** | Windows 10 and 11 | iPhone, iPad and Android |
+| **Get it** | [Download the latest version](../../releases/latest) | [Put it online yourself](phone/README.md#put-it-online). It's new, and there's no public link yet |
+| **What it is** | An app that waits by the clock | An app you add to your Home Screen from a link, with no app store |
+| **Who does the checking** | Your PC, using about 2 MB of memory | A small free server, so your battery doesn't have to |
+| **Games you already own** | Skipped, because it can see your Steam and Epic libraries | Listed, because phones can't see your libraries. Press **Skip** |
+| **Instructions** | [On this page](#the-windows-version) | [On the phone version's page](phone/README.md) |
+
+You can use either one or both. They don't share what you've claimed.
 
 ![Loot Scout's window with five free games ready to claim](docs/window.png)
 
-*The games in this picture are made up.*
+![The phone version showing the free games, how to claim one, and the games already claimed](phone/phone.png)
+
+*The games in these pictures are made up.*
 
 ## What it does
 
@@ -14,10 +27,22 @@ Loot Scout is a free Windows app that tells you when paid games go free. Twice a
 - **Tells you.** The notification shows the game, what it usually costs and when it stops being free.
 - **Takes you to the claim.** Press **Claim** and the game's page opens in the store's own app or your browser. Finish there and it's yours to keep.
 - **Reminds you.** If the clock is running out on a game you haven't claimed, you get a last call.
-- **Skips games you own.** It looks at your Steam and Epic libraries first.
-- **Stays out of the way.** It uses about 2 MB of memory while it waits, and it won't check in the middle of a full-screen game.
+- **Skips games you own.** On Windows, it looks at your Steam and Epic libraries first.
+- **Stays out of the way.** On Windows, it uses about 2 MB of memory while it waits, and it won't check in the middle of a full-screen game.
 
-## What you need
+## Why doesn't it claim the games by itself?
+
+Steam and Epic don't allow it. Their rules ban programs that press their buttons for you, and breaking them can cost you your account. So Loot Scout takes you to the right page, and you press the store's button yourself.
+
+## The phone version
+
+It works like the Windows version: the same stores, the same notifications and the same last call before a game runs out. Its code, how to get it on your phone and how to use it are in the [phone folder](phone/README.md).
+
+It has passed its tests in phone-sized browsers, but it hasn't been tried on a real phone yet.
+
+## The Windows version
+
+### What you need
 
 - Windows 10 or 11, 64-bit
 - Microsoft Edge WebView2, which draws the window. Windows 11 has it, and so do most Windows 10 PCs. If yours doesn't, Loot Scout offers to open Microsoft's download page
@@ -25,7 +50,7 @@ Loot Scout is a free Windows app that tells you when paid games go free. Twice a
 
 **Tried so far:** one PC with Windows 11. It has found real giveaways on Epic Games, Steam, GOG and a few smaller stores. Xbox had none at the time, so that part has only been tested with saved pages. If it misses a game, [say so here](../../issues).
 
-## Install it
+### Install it
 
 1. Go to the [download page](../../releases/latest). Under **Assets**, click **LootScout.zip**.
 2. Open your Downloads folder, right-click the zip, and choose **Extract All**. Pick a folder you'll keep, because Loot Scout runs from there.
@@ -34,7 +59,7 @@ Loot Scout is a free Windows app that tells you when paid games go free. Twice a
 
 The window opens and checks the stores right away. Loot Scout also adds itself to the Start menu and starts with Windows, so it can keep looking. You can turn that off in **Settings**.
 
-## Use it
+### Use it
 
 1. When a game goes free, you get a notification. Press **Claim**. If several are free at once, press **Show me** to see the list.
 2. The store opens at the right page. Finish there:
@@ -52,7 +77,7 @@ The window opens and checks the stores right away. Loot Scout also adds itself t
 
 To open Loot Scout yourself, click the treasure chest by the clock. It may be behind the small arrow. The chest is open when games are waiting. Closing the window doesn't stop the checks.
 
-## Settings
+### Settings
 
 | Setting | What it changes |
 |---|---|
@@ -65,17 +90,15 @@ To open Loot Scout yourself, click the treasure chest by the clock. It may be be
 | **Xbox free weekends** | Notifications for games you can play for a few days but not keep. Starts off |
 | **Open games in the store's own app** | Turn it off to use your browser instead |
 
-## Why doesn't it claim the games by itself?
+### What it knows about you
 
-Steam and Epic don't allow it. Their rules ban programs that press their buttons for you, and breaking them can cost you your account. So Loot Scout takes you to the right page, and you press the store's button yourself.
-
-## What it knows about you
+This is about the Windows version. The phone version has [its own page on this](phone/README.md#what-it-knows-about-you).
 
 Loot Scout never asks for a password and never signs in to anything. It reads the same public pages anyone can see. The stores are told your country and time zone, so prices and end times are right. To skip games you own, it reads the lists that Steam and Epic keep on your PC, and nothing from them is sent anywhere. There are no ads and no tracking.
 
 What it saves goes in the `data` folder next to the app.
 
-## If something isn't right
+### If something isn't right
 
 - **No notifications?** In **Settings**, press **Show one**. If nothing appears, Windows has notifications turned off, or Do Not Disturb is on.
 - **You claimed a game and it's still listed?** Press **I got it**.
@@ -106,6 +129,8 @@ Where the games come from:
 | Xbox free weekends | The Free Play Days posts on Xbox Wire |
 | GOG | GOG's public catalogue |
 | Everything else | [GamerPower.com](https://www.gamerpower.com)'s free API |
+
+The phone version is described in [its own folder](phone/README.md#for-developers). It uses the same rules, from `src/core`.
 
 The tests run on any system with `cargo test`. To build the Windows program on Linux or WSL, install mingw-w64 and Rust's `x86_64-pc-windows-gnu` target, then run `cargo build --release --target x86_64-pc-windows-gnu`. Put Microsoft's `WebView2Loader.dll` beside the finished program. It comes in the [WebView2 package](https://www.nuget.org/packages/Microsoft.Web.WebView2).
 
