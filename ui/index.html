@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://art.lootscout.example; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:">
+<meta name="viewport" content="width=device-width">
+<title>Loot Scout</title>
+<style>/*{app.css}*/</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Pages">
+    <button data-page="free">Free now</button>
+    <button data-page="claimed">Claimed</button>
+    <button data-page="settings">Settings</button>
+  </nav>
+  <div class="status"><span id="status" role="status"></span><button id="check" class="quiet">Check now</button></div>
+</header>
+<main id="main"></main>
+<script>/*{app.js}*/</script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+{
+ "data": {
+  "Catalog": {
+   "searchStore": {
+    "elements": [
+     {
+      "title": "Harbor Lights",
+      "id": "aa11",
+      "namespace": "n1",
+      "offerType": "BASE_GAME",
+      "keyImages": [
+       {
+        "type": "Thumbnail",
+        "url": "https://cdn1.epicgames.com/x/harbor-thumb.jpg"
+       },
+       {
+        "type": "DieselStoreFrontWide",
+        "url": "https://cdn1.epicgames.com/x/harbor-wide.jpg"
+       }
+      ],
+      "productSlug": null,
+      "urlSlug": "c0ffee",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       }
+      ],
+      "catalogNs": {
+       "mappings": [
+        {
+         "pageSlug": "harbor-lights-1a2b3c",
+         "pageType": "productHome"
+        }
+       ]
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 1999,
+        "voucherDiscount": 0,
+        "discount": 1999,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$19.99",
+         "discountPrice": "0",
+         "intermediatePrice": "0"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2026-12-31T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Old Style Slug",
+      "id": "aa12",
+      "namespace": "n2",
+      "offerType": "BASE_GAME",
+      "keyImages": [
+       {
+        "type": "Thumbnail",
+        "url": "https://cdn1.epicgames.com/x/old-thumb.jpg"
+       },
+       {
+        "type": "DieselStoreFrontWide",
+        "url": "https://cdn1.epicgames.com/x/old-wide.jpg"
+       }
+      ],
+      "productSlug": "old-style/home",
+      "urlSlug": "zzz",
+      "categories": [
+       {
+        "path": "games"
+       }
+      ],
+      "catalogNs": {
+       "mappings": null
+      },
+      "offerMappings": null,
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 999,
+        "voucherDiscount": 0,
+        "discount": 999,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$9.99",
+         "discountPrice": "0",
+         "intermediatePrice": "0"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2026-12-31T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Harbor Lights: Lantern Pack",
+      "id": "aa13",
+      "namespace": "n1",
+      "offerType": "ADD_ON",
+      "keyImages": [],
+      "productSlug": null,
+      "urlSlug": "zzz",
+      "categories": [
+       {
+        "path": "addons"
+       }
+      ],
+      "catalogNs": {
+       "mappings": [
+        {
+         "pageSlug": "harbor-lights-1a2b3c",
+         "pageType": "productHome"
+        }
+       ]
+      },
+      "offerMappings": [
+       {
+        "pageSlug": "harbor-lights-lantern-9z",
+        "pageType": "offer"
+       }
+      ],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 499,
+        "voucherDiscount": 0,
+        "discount": 499,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$4.99",
+         "discountPrice": "0",
+         "intermediatePrice": "0"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2026-12-31T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Only On Sale",
+      "id": "aa14",
+      "namespace": "n4",
+      "offerType": "BASE_GAME",
+      "keyImages": [],
+      "productSlug": "only-on-sale",
+      "urlSlug": "x",
+      "categories": [],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 2399,
+        "originalPrice": 5999,
+        "voucherDiscount": 0,
+        "discount": 3600,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$59.99",
+         "discountPrice": "$23.99",
+         "intermediatePrice": "$23.99"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2027-01-07T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 40
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "No Promotion",
+      "id": "aa15",
+      "namespace": "n5",
+      "offerType": "BASE_GAME",
+      "keyImages": [],
+      "productSlug": "no-promo",
+      "urlSlug": "x",
+      "categories": [],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0,
+        "voucherDiscount": 0,
+        "discount": 0,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "0",
+         "discountPrice": "0",
+         "intermediatePrice": "0"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": null
+     },
+     {
+      "title": "Bundle Of Things",
+      "id": "aa16",
+      "namespace": "n6",
+      "offerType": "BUNDLE",
+      "keyImages": [],
+      "productSlug": "things-bundle",
+      "urlSlug": "x",
+      "categories": [
+       {
+        "path": "bundles"
+       },
+       {
+        "path": "freegames"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 2999,
+        "voucherDiscount": 0,
+        "discount": 2999,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$29.99",
+         "discountPrice": "0",
+         "intermediatePrice": "0"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2026-12-31T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Free But Charged",
+      "id": "aa17",
+      "namespace": "n7",
+      "offerType": "BASE_GAME",
+      "keyImages": [],
+      "productSlug": "free-but-charged",
+      "urlSlug": "x",
+      "categories": [],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 1999,
+        "originalPrice": 1999,
+        "voucherDiscount": 0,
+        "discount": 0,
+        "currencyCode": "USD",
+        "currencyInfo": {
+         "decimals": 2
+        },
+        "fmtPrice": {
+         "originalPrice": "$19.99",
+         "discountPrice": "$19.99",
+         "intermediatePrice": "$19.99"
+        }
+       },
+       "lineOffers": [
+        {
+         "appliedRules": []
+        }
+       ]
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-17T16:00:00.000Z",
+           "endDate": "2026-12-31T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     }
+    ],
+    "paging": {
+     "count": 1000,
+     "total": 7
+    }
+   }
+  }
+ },
+ "extensions": {}
+}

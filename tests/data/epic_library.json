@@ -1,0 +1,5 @@
+{"items":[
+ {"relationshipId":"n1:i1:a1","appId":{"namespaceId":"n1","itemId":"i1","appName":"a1"},"recordType":"APPLICATION","acquisitionDate":"2024-08-01T12:00:00.000Z","tags":[],"title":"Harbor Lights","productId":"p1","owned":true},
+ {"relationshipId":"n2:i2:a2","appId":{"namespaceId":"n2","itemId":"i2","appName":"a2"},"recordType":"APPLICATION","acquisitionDate":"2026-12-24T18:00:00.000Z","tags":[],"title":"Sea of Stars: Sunset Edition","productId":"p2","owned":true},
+ {"relationshipId":"n3:i3:a3","appId":{"namespaceId":"n3","itemId":"i3","appName":"a3"},"recordType":"APPLICATION","acquisitionDate":"2023-01-01T00:00:00.000Z","tags":[],"title":"Was Refunded","productId":"p3","owned":false}],
+ "expiresAt":1798140000000,"cachedAt":1798136400000,"schemaVersion":4}

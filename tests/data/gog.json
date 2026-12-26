@@ -1,0 +1,75 @@
+{
+ "pages": 1,
+ "productCount": 3,
+ "products": [
+  {
+   "id": "1111",
+   "slug": "clockwork_moor",
+   "title": "Clockwork Moor",
+   "productType": "game",
+   "coverHorizontal": "https://images.gog-statics.com/clockwork_moor.png",
+   "coverVertical": "https://images.gog-statics.com/clockwork_moorv.jpg",
+   "price": {
+    "final": "$0.00",
+    "base": "$14.99",
+    "discount": "-100%",
+    "finalMoney": {
+     "amount": "0.00",
+     "currency": "USD",
+     "discount": "14.99"
+    },
+    "baseMoney": {
+     "amount": "14.99",
+     "currency": "USD"
+    }
+   },
+   "storeLink": "https://www.gog.com/en/game/clockwork_moor"
+  },
+  {
+   "id": "1948839141",
+   "slug": "apocalipsis_wormwood_edition",
+   "title": "Apocalipsis: Wormwood Edition",
+   "productType": "game",
+   "coverHorizontal": "https://images.gog-statics.com/apocalipsis_wormwood_edition.png",
+   "coverVertical": "https://images.gog-statics.com/apocalipsis_wormwood_editionv.jpg",
+   "price": {
+    "final": "$0.49",
+    "base": "$9.99",
+    "discount": "-100%",
+    "finalMoney": {
+     "amount": "0.49",
+     "currency": "USD",
+     "discount": "9.99"
+    },
+    "baseMoney": {
+     "amount": "9.99",
+     "currency": "USD"
+    }
+   },
+   "storeLink": "https://www.gog.com/en/game/apocalipsis_wormwood_edition"
+  },
+  {
+   "id": "2222",
+   "slug": "always_free_demo",
+   "title": "Always Free Demo",
+   "productType": "game",
+   "coverHorizontal": "https://images.gog-statics.com/always_free_demo.png",
+   "coverVertical": "https://images.gog-statics.com/always_free_demov.jpg",
+   "price": {
+    "final": "$0.00",
+    "base": "$0.00",
+    "discount": "-100%",
+    "finalMoney": {
+     "amount": "0.00",
+     "currency": "USD",
+     "discount": "0.00"
+    },
+    "baseMoney": {
+     "amount": "0.00",
+     "currency": "USD"
+    }
+   },
+   "storeLink": "https://www.gog.com/en/game/always_free_demo"
+  }
+ ]
+}
